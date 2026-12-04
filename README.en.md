@@ -4,6 +4,8 @@
 
 Organic Chemistry Alpha Coin (OCAMOL) is the token of the Organic Chemistry Alpha project. This repository documents its two Devnet issuances, its production issuance on Solana Mainnet and the first Mainnet transfer. The guide follows the original Android deployment in Termux. Anyone can verify the results using public Solana RPC data. [Project dashboard](https://organicchemistryalpha.com/ocamol/)
 
+[Solana Explorer screenshots, verified issuance and transfer, and a proposed payment pilot for both stores](OCAMOL-MAINNET.en.md)
+
 ## Identify the production token
 
 | Network | Mint address | Purpose |
