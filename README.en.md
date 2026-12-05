@@ -6,6 +6,8 @@ Organic Chemistry Alpha Coin (OCAMOL) is the token of the Organic Chemistry Alph
 
 [Solana Explorer screenshots, verified issuance and transfer, and a proposed payment pilot for both stores](OCAMOL-MAINNET.en.md)
 
+[Cost of recreating OCAMOL and integrating payments in Poland, Germany and the USA](OCAMOL-COST.en.md)
+
 ## Identify the production token
 
 | Network | Mint address | Purpose |

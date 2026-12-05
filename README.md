@@ -8,6 +8,8 @@ Organic Chemistry Alpha Coin (OCAMOL) to token projektu Organic Chemistry Alpha.
 
 [Zdjęcia z Solana Explorer, potwierdzenie emisji i przelewu oraz propozycja płatności w obu sklepach](OCAMOL-MAINNET.pl.md)
 
+[Koszt odtworzenia OCAMOL i wdrożenia płatności w Polsce, Niemczech i USA](OCAMOL-COST.pl.md)
+
 ## Który OCAMOL jest produkcyjny?
 
 | Sieć | Mint | Zastosowanie |
