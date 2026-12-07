@@ -1,3 +1,20 @@
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/8ef51824-3d46-47d9-8ade-ebc0e32453e2"><img src="https://github.com/user-attachments/assets/4a648536-9e7f-483c-9cad-dd5f0938c663" width="960" alt="Animowany baner Organic Chemistry Alpha Coin – otwórz film z etapu prototypu"></a>
+</p>
+
+<details>
+<summary>Odtwórz film z etapu prototypu (8 s)</summary>
+
+https://github.com/user-attachments/assets/8ef51824-3d46-47d9-8ade-ebc0e32453e2
+
+[Pobierz film MP4](./alphacoin-banner.mp4?raw=true)
+
+</details>
+
+<p align="center">
+  <a href="./alphacoin-avatar.webp"><img src="./alphacoin-avatar.webp" width="96" height="96" alt="Animowany awatar OCAMOL – złota moneta z atomem"></a>
+</p>
+
 # OCAMOL na Solanie
 
 **Jak stworzyć własny token lub monetę · Wydanie rozszerzone (PDF)**
