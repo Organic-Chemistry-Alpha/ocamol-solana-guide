@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/8ef51824-3d46-47d9-8ade-ebc0e32453e2
 </details>
 
 <p align="center">
-  <a href="./alphacoin-avatar.webp"><img src="./alphacoin-avatar.webp" width="96" height="96" alt="Animowany awatar OCAMOL – złota moneta z atomem"></a>
+  <a href="./alphacoin-avatar.webp"><img src="./alphacoin-avatar.webp" width="384" alt="Animowany awatar OCAMOL – złota moneta z atomem"></a>
 </p>
 
 # OCAMOL na Solanie
