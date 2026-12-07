@@ -1,5 +1,12 @@
 # OCAMOL on Solana
 
+**How to create your own token or native coin · Expanded edition (PDF)**
+
+- ⭐ [Polski (54 strony)](OCAMOL-PL.pdf)
+- ⭐ [English (58 pages)](OCAMOL-EN.pdf)
+- ⭐ [Deutsch (61 Seiten)](OCAMOL-DE.pdf)
+- ⭐ [Українська (60 сторінок)](OCAMOL-UK.pdf)
+
 [English guide (PDF, 13 pages)](OCAMOL-Termux-EN.pdf) · [Polski](README.md) · [Polish PDF](OCAMOL-Termux-PL.pdf)
 
 Organic Chemistry Alpha Coin (OCAMOL) is the token of the Organic Chemistry Alpha project. This repository documents its two Devnet issuances, its production issuance on Solana Mainnet and the first Mainnet transfer. The guide follows the original Android deployment in Termux. Anyone can verify the results using public Solana RPC data. [Project dashboard](https://organicchemistryalpha.com/ocamol/)

@@ -1,5 +1,12 @@
 # OCAMOL na Solanie
 
+**Jak stworzyć własny token lub monetę · Wydanie rozszerzone (PDF)**
+
+- ⭐ [Polski (54 strony)](OCAMOL-PL.pdf)
+- ⭐ [English (58 pages)](OCAMOL-EN.pdf)
+- ⭐ [Deutsch (61 Seiten)](OCAMOL-DE.pdf)
+- ⭐ [Українська (60 сторінок)](OCAMOL-UK.pdf)
+
 [English guide](README.en.md) · [English PDF](OCAMOL-Termux-EN.pdf)
 
 Organic Chemistry Alpha Coin (OCAMOL) to token projektu Organic Chemistry Alpha. To repozytorium dokumentuje dwie emisje próbne na Solana Devnet, produkcyjną emisję na Solana Mainnet oraz pierwszy przelew produkcyjny. Poradnik opisuje pracę na Androidzie w Termuxie. Do samodzielnego sprawdzenia wyników wystarczy połączenie z publicznym węzłem Solany.
