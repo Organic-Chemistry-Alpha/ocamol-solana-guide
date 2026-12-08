@@ -1,18 +1,22 @@
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/8ef51824-3d46-47d9-8ade-ebc0e32453e2"><img src="https://github.com/user-attachments/assets/4a648536-9e7f-483c-9cad-dd5f0938c663" width="960" alt="Animowany baner Organic Chemistry Alpha Coin – otwórz film z etapu prototypu"></a>
+  <a href="https://organicchemistryalpha.com/"><img src="./organic-chemistry-alpha-banner.svg" width="1600" alt="Organic Chemistry Alpha — przejdź do witryny"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/45520884-6dec-4de6-835a-070d9e9fe9cc"><img src="./ocamol-mainnet.webp" width="960" alt="Organic Chemistry Alpha Coin — emisja 600 000 000 OCAMOL na Solana Mainnet. Otwórz film."></a>
 </p>
 
 <details>
-<summary>Odtwórz film z etapu prototypu (8 s)</summary>
+<summary>Odtwórz film o emisji OCAMOL na Solana Mainnet (8 s)</summary>
 
-https://github.com/user-attachments/assets/8ef51824-3d46-47d9-8ade-ebc0e32453e2
+https://github.com/user-attachments/assets/45520884-6dec-4de6-835a-070d9e9fe9cc
 
 [Pobierz film MP4](./alphacoin-banner.mp4?raw=true)
 
 </details>
 
 <p align="center">
-  <a href="./alphacoin-avatar.webp"><img src="./alphacoin-avatar.webp" width="384" alt="Animowany awatar OCAMOL – złota moneta z atomem"></a>
+  <a href="./alphacoin-avatar.webp"><img src="./alphacoin-avatar.webp" width="384" alt="Animowana złota moneta OCAMOL z atomem"></a>
 </p>
 
 # OCAMOL na Solanie
