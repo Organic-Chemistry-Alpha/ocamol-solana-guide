@@ -1,0 +1,100 @@
+LICENCJE I ZAKRES / LICENSES AND SCOPE
+Data przyjęcia / Adoption date 2026-12-14
+
+OCAMOL na Solanie
+https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide
+
+PL — zakres licencji
+
+Licencjodawca posługuje się nazwą Organic Chemistry Alpha. Każde udzielone
+pozwolenie obejmuje wyłącznie prawa, które wydawca posiada lub może udzielić.
+
+CC BY 4.0 (CC-BY-4.0) obejmuje własną prozę w README.md, README.en.md,
+OCAMOL-COST.pl.md, OCAMOL-COST.en.md, OCAMOL-MAINNET.pl.md,
+OCAMOL-MAINNET.en.md oraz własny tekst objaśniający w OCAMOL-PL.pdf,
+OCAMOL-EN.pdf, OCAMOL-DE.pdf, OCAMOL-UK.pdf, OCAMOL-Termux-PL.pdf
+oraz OCAMOL-Termux-EN.pdf. Wymienienie PDF obejmuje tylko własną prozę.
+
+Licencja pozwala udostępniać i opracowywać objęte treści, również komercyjnie,
+na jej standardowych warunkach. Przy udostępnianiu trzeba zachować wymagane
+oznaczenia, podać licencję i wskazać zmiany. Udzielone prawa są nieodwołalne
+przy przestrzeganiu warunków. Sugerowane oznaczenie źródła to Organic Chemistry
+Alpha, tytuł opracowania, adres repozytorium i CC BY 4.0 z odsyłaczem do licencji.
+
+MIT obejmuje własny kod w rpc.sh, verify-mint.sh i verify-transactions.sh
+oraz oryginalne przykłady kodu wydawcy. Pełny tekst MIT znajduje się poniżej.
+Zależności i kod innych autorów zachowują własne warunki.
+
+Wyłączone są katalogi i materiały dostawców, cudze publikacje i cytaty, logotypy,
+znaki towarowe, zdjęcia, zrzuty ekranu, filmy, animacje i inne materiały medialne,
+chyba że są odrębnie i wyraźnie licencjonowane. Wyłączenie obejmuje także
+materiały osadzone w PDF i Markdown. Dane blockchain i publiczne adresy kont
+nie są przedstawiane jako wyłączna własność wydawcy. Włączenie materiału do
+repozytorium nie potwierdza praw do jego licencjonowania. Cena pobrania 0 zł
+nie rozszerza zakresu. Prawa wynikające z prawa i odrębnych licencji pozostają
+zachowane. Powyższy opis wskazuje objęte materiały i nie zmienia warunków CC
+ani MIT. Nie udziela pozwolenia na sugerowanie poparcia wydawcy przez użycie marki.
+
+EN — license scope
+
+The licensor uses the publishing name Organic Chemistry Alpha. Each license
+grant covers only rights the publisher owns or is authorized to license.
+
+CC BY 4.0 (CC-BY-4.0) covers its original prose in the Markdown files and
+original explanatory prose in the PDF files listed above. Naming a PDF covers
+only that original prose. The standard license permits sharing and adaptation,
+including commercial use, subject to its conditions. Retain required notices,
+identify the license and indicate modifications when sharing. The grant is
+irrevocable while its conditions are met. Suggested attribution is Organic
+Chemistry Alpha, the work title, the repository URL and CC BY 4.0 with its URL.
+
+MIT covers the publisher's original code in rpc.sh, verify-mint.sh and
+verify-transactions.sh, and its original code examples. The full MIT text
+appears below. Dependencies and third-party code retain their own terms.
+
+Supplier catalogs and materials, third-party excerpts, logos, trademarks,
+photographs, screenshots, videos, animations and other media are excluded
+unless separately and expressly licensed, including when embedded in PDF or
+Markdown. Public account addresses and blockchain data are not claimed as the
+publisher's exclusive property. Repository inclusion does not establish rights
+to license a work. A 0 zł price does not enlarge the scope. Separate licenses
+and rights under applicable law remain unaffected. This scope notice does not
+modify CC BY 4.0 or MIT. It grants no right to imply endorsement through branding.
+
+OFICJALNE WARUNKI / OFFICIAL TERMS
+
+CC BY 4.0 — oficjalny adres / canonical license URL
+https://creativecommons.org/licenses/by/4.0/
+
+CC BY 4.0 — pełny tekst prawny PL / official Polish legal code
+https://creativecommons.org/licenses/by/4.0/legalcode.pl
+
+CC BY 4.0 — pełny tekst prawny EN / official English legal code
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+MIT — oficjalny tekst / official text
+https://opensource.org/license/mit
+
+FULL MIT LICENSE — FOR THE CODE IDENTIFIED ABOVE
+
+MIT License
+
+Copyright (c) 2026 Organic Chemistry Alpha
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

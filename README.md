@@ -76,3 +76,10 @@ Dla pierwszej emisji testowej użyj argumentu `devnet-a`, a dla emisji z logo `d
 Publiczne wydanie zawiera opis historycznych komend emisyjnych, procedurę zasilania Devnet przez Coinbase Developer Platform oraz odczyty działające na publicznych danych. Skrypty do podpisywania emisji były przygotowane dla konkretnych kluczy projektu. Repozytorium udostępnia skrypty weryfikacyjne, a nazwy dawnych paczek w PDF służą odtworzeniu przebiegu prac. [Coinbase Developer Platform Faucet](https://docs.cdp.coinbase.com/faucets/introduction/welcome)
 
 Końcowa część poradnika przedstawia propozycje kolejnego etapu, m.in. głosowanie posiadaczy nad rozwojem sekcji naukowej i niezbywalną odznakę za zaakceptowaną recenzję. Ich opis jest projektem do przetestowania.
+
+## Licencje / Licenses
+
+Dokumentacja i autorskie teksty objaśniające w PDF wskazane w [LICENSE.txt](LICENSE.txt) są objęte CC BY 4.0. Wskazany własny kod wydawcy podlega MIT. Zakres obejmuje wyłącznie prawa wydawcy, z wyłączeniami dla katalogów, materiałów dostawców, cudzych treści, znaków i mediów opisanymi w tym pliku.
+
+The original documentation and explanatory PDF prose identified in [LICENSE.txt](LICENSE.txt) are licensed under CC BY 4.0. The identified original publisher code is licensed under MIT. The scope covers only rights the publisher can grant, with the stated exclusions for catalogs, supplier materials, third-party content, brands and media.
+
